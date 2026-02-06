@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحبيني يا غيثة؟ 💗</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9acb, #ff4fa3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+}
+
+.box {
+    background: rgba(255,255,255,0.15);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+#yes {
+    background: #ff2e8a;
+    color: white;
+}
+
+#no {
+    background: #ffffff;
+    color: #ff2e8a;
+    position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<!-- موسيقى من يوتيوب -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/7mN4QkX8YcE?autoplay=1&loop=1&playlist=7mN4QkX8YcE"
+frameborder="0" allow="autoplay"></iframe>
+
+<div class="box">
+    <h1>غيثة 💗<br>تحبيني؟ 😳</h1>
+
+    <button id="yes" onclick="love()">نعم 😍</button>
+    <button id="no" onmouseover="moveNo()">لا 🙃</button>
+</div>
+
+<script>
+function love() {
+    document.body.innerHTML =
+    "<h1 style='color:white;font-size:35px'>كنت عارف 😭💗<br>نحبك بزاف يا غيثة 💍</h1>";
+}
+
+function moveNo() {
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+
+    let btn = document.getElementById("no");
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
